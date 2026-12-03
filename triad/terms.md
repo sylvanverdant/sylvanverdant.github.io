@@ -5,13 +5,13 @@ layout: default
 
 # Triad – Terms of Use
 
-**Last updated: 25 October 2026**
+**Last updated: 3 December 2026**
 
-Triad ("the app") is an Android app for exploring chords, progressions and songs. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). These terms apply when you download or use it. If you do not agree with them, please do not use the app. Nothing in these terms takes away the rights consumer law gives you where you live.
+Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). These terms apply when you download or use it. If you do not agree with them, please do not use the app. Nothing in these terms takes away the rights consumer law gives you where you live.
 
 ## 1. Your licence to use Triad
 
-We give you a personal, non-exclusive, non-transferable licence to use Triad on Android devices you own or control, as distributed through Google Play. You may not copy, sell or redistribute the app, take it apart to get at its code, sounds or amp models (except where the law allows it), or get around the purchase that unlocks Triad Studio.
+We give you a personal, non-exclusive, non-transferable licence to use Triad on Android or iOS devices you own or control, as distributed through Google Play or the Apple App Store. You may not copy, sell or redistribute the app, take it apart to get at its code, sounds or amp models (except where the law allows it), or get around the purchase or subscription that unlocks Triad Studio.
 
 The app contains sound samples and other material from third parties under their own licences; they are listed with their licences in Settings → About. The amp models (Neural Amp Modeler captures) were made for Triad and may only be used inside the app.
 
@@ -23,25 +23,38 @@ If you write a song with a chat assistant and import it, what that assistant giv
 
 ## 3. Free version and Triad Studio
 
-The free version lets you explore scales, chords and progressions, build songs, keep up to 3 saved songs, use your own tunings and scales, share audio recordings and chord-chart PDFs, and try every other export (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
+The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Acoustic and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums and ready-made Analog Synth and Drum Synth presets), keep up to 3 saved songs, preview the synth knob editors, share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and song text, and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
 
-**Triad Studio** is an optional one-time purchase, with no subscription. It unlocks unlimited saved songs, whole-song MIDI and MusicXML export, full tablature and score PDFs, stem export (one audio file per track) and automatic backup to your own Google Drive with dated copies from the last 7 days. The purchase belongs to the Google account you bought it with and can be restored in the app on your other devices signed in to that account.
+**Triad Studio** unlocks:
+- Studio sounds and neural amps (Jazz and Crunch guitar amps, Bright and Electric pianos, Electronic drums),
+- saving custom patches in the Analog Synth and Drum Synth editors,
+- per-track mixing and effects (EQ, organ/synth shaper, compressor, reverb, echo and drum kit mix),
+- unlimited saved songs,
+- lossless WAV and FLAC audio export, whole-song MIDI, MusicXML and stem export, and complete score and tablature PDFs (without the "Made with Triad" footer),
+- automatic cloud backup to your own iCloud (on iOS) or Google Drive with dated copies from the last 7 days.
 
-We may update, change or remove features over time, for example to fix problems, to follow a change in the law or in Google Play's rules, or to improve the app. If a change takes away part of Triad Studio, you keep the rights consumer law gives you.
+Triad Studio is available as either:
+- a **yearly auto-renewing subscription** (with a 7-day free trial for eligible new subscribers), or
+- a **one-time lifetime purchase** with no subscription.
 
-## 4. Purchases, withdrawal and refunds
+Purchases and subscriptions belong to the Google account (on Android) or Apple Account (on iOS) used to buy them, are separate between platforms, and can be restored in the app on your other devices signed in to that same account.
 
-Purchases are made through Google Play and handled entirely by Google, under Google Play's own terms; we never receive your card or payment details. Prices are shown in the app and in Google Play, including any tax Google adds.
+We may update, change or remove features over time, for example to fix problems, to follow a change in the law or in store rules, or to improve the app. If a change takes away part of Triad Studio, you keep the rights consumer law gives you.
 
-Triad Studio is digital content that is unlocked as soon as you buy it. If you live in the European Union, the 14-day right of withdrawal does not apply once the content has been unlocked, provided you agreed to immediate delivery and acknowledged that you lose that right when you bought it, as Google Play's terms describe.
+## 4. Subscriptions, free trials, withdrawal and refunds
 
-Refunds are handled by Google Play under the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637).
+Purchases and subscriptions are handled entirely by Google Play (on Android) or Apple App Store (on iOS) under their respective terms; we never receive your card or payment details. Prices are shown in the app and in the store, including any applicable tax.
+
+- **Auto-renewal and cancellation:** if you choose the yearly subscription, it automatically renews each year at the shown price unless you cancel it before the end of the current period (or before the end of the 7-day free trial) in your Google Play or Apple Account subscription settings.
+- **After a subscription ends:** your saved songs remain on your device and continue to play as saved; you simply return to the free-tier limits for adding Studio sounds/effects, saving more than 3 songs, cloud backup and full exports.
+- **Right of withdrawal (EU):** Triad Studio is digital content unlocked immediately upon purchase. If you live in the European Union, the 14-day right of withdrawal does not apply once digital content has been unlocked, provided you agreed to immediate delivery and acknowledged that you lose that right when buying, as described by Google Play or Apple.
+- **Refunds:** handled directly by Google Play under the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637) or by Apple under [Apple's refund process](https://support.apple.com/en-us/118223).
 
 ## 5. Your data and backups
 
-Your music is stored on your device. Deleted songs and progressions stay in the app's trash for 30 days before they are gone for good. If you turn on cloud backup (Triad Studio), the app keeps a backup and dated copies of it in a private app folder in your own Google Drive; see the [Privacy Policy](privacy) for what is stored and how to delete it.
+Your music is stored on your device. Deleted songs and progressions stay in the app's trash for 30 days before they are gone for good. If you turn on cloud backup (Triad Studio), the app keeps a backup and dated copies of it in a private app folder in your own iCloud (on iOS) or Google Drive; see the [Privacy Policy](privacy) for what is stored and how to delete it.
 
-We do not run servers that hold your music, so we cannot recover anything for you. Uninstalling the app or clearing its data deletes what is on the device. Keep a backup (a backup file is free; cloud backup is part of Triad Studio) of anything you do not want to lose.
+We do not run servers that hold your music, so we cannot recover anything for you. Uninstalling the app or clearing its data deletes what is on the device. Keep a backup (a local backup file is free; automatic cloud backup is part of Triad Studio) of anything you do not want to lose.
 
 ## 6. No warranty
 
