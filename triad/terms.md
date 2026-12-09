@@ -5,7 +5,7 @@ layout: default
 
 # Triad – Terms of Use
 
-**Last updated: 3 December 2026**
+**Last updated: 9 December 2026**
 
 Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). These terms apply when you download or use it. If you do not agree with them, please do not use the app. Nothing in these terms takes away the rights consumer law gives you where you live.
 
@@ -23,12 +23,12 @@ If you write a song with a chat assistant and import it, what that assistant giv
 
 ## 3. Free version and Triad Studio
 
-The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Acoustic and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums and ready-made Analog Synth and Drum Synth presets), keep up to 3 saved songs, preview the synth knob editors, share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and song text, and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
+The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), keep up to 3 saved songs, preview all Studio tones, synth editors and FX pedals live, share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and song text, and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
 
 **Triad Studio** unlocks:
-- Studio sounds and neural amps (Jazz and Crunch guitar amps, Bright and Electric pianos, Electronic drums),
+- Studio sounds and neural amps (Steel and Electro-Acoustic guitars, Jazz, Crunch and Distortion guitar amps, Bright and Electric pianos, Electronic drums),
 - saving custom patches in the Analog Synth and Drum Synth editors,
-- per-track mixing and effects (EQ, organ/synth shaper, compressor, reverb, echo and drum kit mix),
+- the full 13-pedal stereo FX Loop (Studio rigs, custom pedalboards and saving chains to your library), timeline FX switches and drum kit mix,
 - unlimited saved songs,
 - lossless WAV and FLAC audio export, whole-song MIDI, MusicXML and stem export, and complete score and tablature PDFs (without the "Made with Triad" footer),
 - automatic cloud backup to your own iCloud (on iOS) or Google Drive with dated copies from the last 7 days.
@@ -46,6 +46,7 @@ We may update, change or remove features over time, for example to fix problems,
 Purchases and subscriptions are handled entirely by Google Play (on Android) or Apple App Store (on iOS) under their respective terms; we never receive your card or payment details. Prices are shown in the app and in the store, including any applicable tax.
 
 - **Auto-renewal and cancellation:** if you choose the yearly subscription, it automatically renews each year at the shown price unless you cancel it before the end of the current period (or before the end of the 7-day free trial) in your Google Play or Apple Account subscription settings.
+- **Switching from yearly to lifetime:** if you purchase the one-time lifetime unlock while a yearly subscription (or free trial) is active, Google Play and Apple App Store do not cancel the subscription automatically; you should cancel it in your store subscription settings so it does not renew.
 - **After a subscription ends:** your saved songs remain on your device and continue to play as saved; you simply return to the free-tier limits for adding Studio sounds/effects, saving more than 3 songs, cloud backup and full exports.
 - **Right of withdrawal (EU):** Triad Studio is digital content unlocked immediately upon purchase. If you live in the European Union, the 14-day right of withdrawal does not apply once digital content has been unlocked, provided you agreed to immediate delivery and acknowledged that you lose that right when buying, as described by Google Play or Apple.
 - **Refunds:** handled directly by Google Play under the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637) or by Apple under [Apple's refund process](https://support.apple.com/en-us/118223).

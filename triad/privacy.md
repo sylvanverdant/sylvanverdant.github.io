@@ -5,7 +5,7 @@ layout: default
 
 # Triad – Privacy Policy
 
-**Last updated: 3 December 2026**
+**Last updated: 9 December 2026**
 
 Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). This policy explains what happens to your data when you use it.
 
@@ -17,7 +17,7 @@ Your songs, progressions, folders, settings, local app review prompt timing and 
 
 ## Optional iCloud backup (iOS)
 
-On iOS, if you turn on **iCloud** backup in Settings (Triad Studio), Triad stores your backup in a private, hidden app container inside your own iCloud account (iCloud Drive). After your first backup, it automatically saves and updates the same backup file (`triad_backup.json`) containing your songs, progressions, melodies and drum patterns, folders, custom tunings and scales, and your 30-day trash, plus dated copies (`triad_snapshot_<time>.json`: the 5 newest and one for each of the last 7 days) so an earlier state can be restored. Older copies are deleted by the app.
+On iOS, if you turn on **iCloud** backup in Settings (Triad Studio), Triad stores your backup in a private, hidden app container inside your own iCloud account (iCloud Drive). After your first backup, it automatically saves and updates the same backup file (`triad_backup.json`) containing your songs, progressions, melodies and drum patterns, folders, custom tunings and scales, saved FX chains, and your 30-day trash, plus dated copies (`triad_snapshot_<time>.json`: the 5 newest and one for each of the last 7 days) so an earlier state can be restored. Older copies are deleted by the app.
 
 - Triad cannot see, read or change any other file in your iCloud.
 - The backup goes directly between your Apple devices and Apple's iCloud. It never passes through any server of ours, and we have no access to it: we cannot open, read or analyse your backup files.
@@ -27,7 +27,7 @@ On iOS, if you turn on **iCloud** backup in Settings (Triad Studio), Triad store
 
 ## Optional Google Drive backup
 
-If you turn on cloud backup in Settings, Triad asks Google for permission to use a private, hidden app-data folder in your own Google Drive (the `drive.appdata` permission). Triad then uploads and automatically updates a backup file (`triad_backup.json`) containing your songs, progressions, melodies and drum patterns, folders, custom tunings and scales, and the songs and progressions you deleted in the last 30 days (the trash), plus dated copies of it (`triad_snapshot_<time>.json`: the 5 newest and one for each of the last 7 days) so an earlier state can be restored. Older copies are deleted by the app.
+If you turn on cloud backup in Settings, Triad asks Google for permission to use a private, hidden app-data folder in your own Google Drive (the `drive.appdata` permission). Triad then uploads and automatically updates a backup file (`triad_backup.json`) containing your songs, progressions, melodies and drum patterns, folders, custom tunings and scales, saved FX chains, and the songs and progressions you deleted in the last 30 days (the trash), plus dated copies of it (`triad_snapshot_<time>.json`: the 5 newest and one for each of the last 7 days) so an earlier state can be restored. Older copies are deleted by the app.
 
 - Triad cannot see, read or change any other file in your Drive.
 - The backup goes directly between your device and Google. It never passes through any server of ours, and we have no access to it: we cannot open, read or analyse your backup files.
