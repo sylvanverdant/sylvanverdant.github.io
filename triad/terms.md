@@ -23,13 +23,12 @@ If you use **Prompt & Patch** (offline copy/paste workflow with an external AI a
 
 ## 3. Free version and Triad Studio
 
-The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), keep up to 3 saved songs, preview all Studio tones, synth editors and FX pedals live, use the offline Prompt & Patch workflow (with isolated live Before/After preview), share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and complete song files (`.json`), and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
+The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build and save unlimited songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Clean DI bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), preview all Studio tones, synth editors and FX pedals live, use the offline Prompt & Patch workflow (with isolated live Before/After preview), share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and complete song files (`.json`), and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
 
 **Triad Studio** unlocks:
-- Studio sounds and neural amps (Steel and Electro-Acoustic guitars, Jazz, Crunch and Distortion guitar amps, Bright and Electric pianos, Electronic drums),
+- Studio sounds and neural amps (Steel and Electro-Acoustic guitars, Jazz, Crunch and Distortion guitar amps, Warm and Crunch bass amps, Bright and Electric pianos, Electronic drums),
 - saving custom patches in the Analog Synth and Drum Synth editors,
 - the full 13-pedal stereo FX Loop (Studio rigs, custom pedalboards and saving chains to your library), timeline FX switches and drum kit mix,
-- unlimited saved songs,
 - lossless WAV and FLAC audio export, whole-song MIDI, MusicXML and stem export, and complete score and tablature PDFs (without the "Made with Triad" footer).
 
 Triad Studio is available as either:
@@ -46,7 +45,7 @@ Purchases and subscriptions are handled entirely by Google Play (on Android) or 
 
 - **Auto-renewal and cancellation:** if you choose the yearly subscription, it automatically renews each year at the shown price unless you cancel it before the end of the current period (or before the end of the 7-day free trial) in your Google Play or Apple Account subscription settings.
 - **Switching from yearly to lifetime:** if you purchase the one-time lifetime unlock while a yearly subscription (or free trial) is active, Google Play and Apple App Store do not cancel the subscription automatically; you should cancel it in your store subscription settings so it does not renew.
-- **After a subscription ends:** your saved songs remain on your device and continue to play as saved; you simply return to the free-tier limits for adding Studio sounds/effects, saving more than 3 songs, and full exports.
+- **After a subscription ends:** your saved songs remain on your device and continue to play as saved; you simply return to the free-tier limits for adding Studio sounds/effects and full exports.
 - **Right of withdrawal (EU):** Triad Studio is digital content unlocked immediately upon purchase. If you live in the European Union, the 14-day right of withdrawal does not apply once digital content has been unlocked, provided you agreed to immediate delivery and acknowledged that you lose that right when buying, as described by Google Play or Apple.
 - **Refunds:** handled directly by Google Play under the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637) or by Apple under [Apple's refund process](https://support.apple.com/en-us/118223).
 
