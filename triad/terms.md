@@ -5,7 +5,7 @@ layout: default
 
 # Triad – Terms of Use
 
-**Last updated: 9 December 2026**
+**Last updated: 16 December 2026**
 
 Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). These terms apply when you download or use it. If you do not agree with them, please do not use the app. Nothing in these terms takes away the rights consumer law gives you where you live.
 
@@ -17,21 +17,20 @@ The app contains sound samples and other material from third parties under their
 
 ## 2. Your music is yours
 
-Songs, progressions, melodies and anything you export from Triad (audio, MIDI, MusicXML, PDF, text) belong to you. You may use them as you like, including commercially. We claim no rights in them and never receive them (see the [Privacy Policy](privacy)).
+Songs, progressions, melodies and anything you export from Triad (audio, MIDI, MusicXML, PDF, song files `.json`) belong to you. You may use them as you like, including commercially. We claim no rights in them and never receive them (see the [Privacy Policy](privacy)).
 
-If you write a song with a chat assistant and import it, what that assistant gives you is governed by its own terms. You are responsible for having the right to use any material you bring into the app.
+If you use **AI Producer** (offline copy/paste Patch Mode with an external AI assistant), you are responsible for reviewing any AI-generated suggestions before using them. Generative AI output is produced by the external service you choose, may occasionally contain musical or technical inaccuracies, and is governed by that service's terms. You are responsible for having the right to use any material you bring into the app.
 
 ## 3. Free version and Triad Studio
 
-The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), keep up to 3 saved songs, preview all Studio tones, synth editors and FX pedals live, share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and song text, and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
+The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), keep up to 3 saved songs, preview all Studio tones, synth editors and FX pedals live, use AI Producer Patch Mode (with isolated live Before/After preview), share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and complete song files (`.json`), and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
 
 **Triad Studio** unlocks:
 - Studio sounds and neural amps (Steel and Electro-Acoustic guitars, Jazz, Crunch and Distortion guitar amps, Bright and Electric pianos, Electronic drums),
 - saving custom patches in the Analog Synth and Drum Synth editors,
 - the full 13-pedal stereo FX Loop (Studio rigs, custom pedalboards and saving chains to your library), timeline FX switches and drum kit mix,
 - unlimited saved songs,
-- lossless WAV and FLAC audio export, whole-song MIDI, MusicXML and stem export, and complete score and tablature PDFs (without the "Made with Triad" footer),
-- automatic cloud backup to your own iCloud (on iOS) or Google Drive with dated copies from the last 7 days.
+- lossless WAV and FLAC audio export, whole-song MIDI, MusicXML and stem export, and complete score and tablature PDFs (without the "Made with Triad" footer).
 
 Triad Studio is available as either:
 - a **yearly auto-renewing subscription** (with a 7-day free trial for eligible new subscribers), or
@@ -47,15 +46,15 @@ Purchases and subscriptions are handled entirely by Google Play (on Android) or 
 
 - **Auto-renewal and cancellation:** if you choose the yearly subscription, it automatically renews each year at the shown price unless you cancel it before the end of the current period (or before the end of the 7-day free trial) in your Google Play or Apple Account subscription settings.
 - **Switching from yearly to lifetime:** if you purchase the one-time lifetime unlock while a yearly subscription (or free trial) is active, Google Play and Apple App Store do not cancel the subscription automatically; you should cancel it in your store subscription settings so it does not renew.
-- **After a subscription ends:** your saved songs remain on your device and continue to play as saved; you simply return to the free-tier limits for adding Studio sounds/effects, saving more than 3 songs, cloud backup and full exports.
+- **After a subscription ends:** your saved songs remain on your device and continue to play as saved; you simply return to the free-tier limits for adding Studio sounds/effects, saving more than 3 songs, and full exports.
 - **Right of withdrawal (EU):** Triad Studio is digital content unlocked immediately upon purchase. If you live in the European Union, the 14-day right of withdrawal does not apply once digital content has been unlocked, provided you agreed to immediate delivery and acknowledged that you lose that right when buying, as described by Google Play or Apple.
 - **Refunds:** handled directly by Google Play under the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637) or by Apple under [Apple's refund process](https://support.apple.com/en-us/118223).
 
 ## 5. Your data and backups
 
-Your music is stored on your device. Deleted songs and progressions stay in the app's trash for 30 days before they are gone for good. If you turn on cloud backup (Triad Studio), the app keeps a backup and dated copies of it in a private app folder in your own iCloud (on iOS) or Google Drive; see the [Privacy Policy](privacy) for what is stored and how to delete it.
+Your music is stored on your device. Deleted songs and progressions stay in the app's trash for 30 days before they are gone for good. Your library is eligible for your device's automatic system backup (Android Auto Backup or iOS device backup, according to your system settings), and you can also export and import a complete local backup file (`.json`) for free at any time in Settings; see the [Privacy Policy](privacy) for details.
 
-We do not run servers that hold your music, so we cannot recover anything for you. Uninstalling the app or clearing its data deletes what is on the device. Keep a backup (a local backup file is free; automatic cloud backup is part of Triad Studio) of anything you do not want to lose.
+We do not run servers that hold your music, so we cannot recover anything for you. Uninstalling the app or clearing its data deletes what is on the device. Keep a backup of anything you do not want to lose.
 
 ## 6. No warranty
 
