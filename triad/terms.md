@@ -5,7 +5,7 @@ layout: default
 
 # Triad – Terms of Use
 
-**Last updated: 16 December 2026**
+**Last updated: 17 December 2026**
 
 Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). These terms apply when you download or use it. If you do not agree with them, please do not use the app. Nothing in these terms takes away the rights consumer law gives you where you live.
 
@@ -19,11 +19,11 @@ The app contains sound samples and other material from third parties under their
 
 Songs, progressions, melodies and anything you export from Triad (audio, MIDI, MusicXML, PDF, song files `.json`) belong to you. You may use them as you like, including commercially. We claim no rights in them and never receive them (see the [Privacy Policy](privacy)).
 
-If you use **AI Producer** (offline copy/paste Patch Mode with an external AI assistant), you are responsible for reviewing any AI-generated suggestions before using them. Generative AI output is produced by the external service you choose, may occasionally contain musical or technical inaccuracies, and is governed by that service's terms. You are responsible for having the right to use any material you bring into the app.
+If you use **Prompt & Patch** (offline copy/paste workflow with an external AI assistant), you are responsible for reviewing any externally generated suggestions before using them. Such output is produced by the external service you choose, may occasionally contain musical or technical inaccuracies, and is governed by that service's terms. You are responsible for having the right to use any material you bring into the app.
 
 ## 3. Free version and Triad Studio
 
-The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), keep up to 3 saved songs, preview all Studio tones, synth editors and FX pedals live, use AI Producer Patch Mode (with isolated live Before/After preview), share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and complete song files (`.json`), and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
+The free version lets you explore scales, chords and progressions (including Emotion Flow, chord borrowing, voice leading and custom tunings), connect MIDI keyboards, build songs with core instrument sounds (Classical and Clean NAM guitar, Upright piano, Pick bass, Acoustic drums, ready-made Analog Synth and Drum Synth presets, and essential built-in FX Loop presets), keep up to 3 saved songs, preview all Studio tones, synth editors and FX pedals live, use the offline Prompt & Patch workflow (with isolated live Before/After preview), share full-mix M4A recordings, chord-chart PDFs, ASCII tabs and complete song files (`.json`), and try other exports (the first 8 bars as MIDI, MusicXML or stems, and the first page of a tablature or score PDF).
 
 **Triad Studio** unlocks:
 - Studio sounds and neural amps (Steel and Electro-Acoustic guitars, Jazz, Crunch and Distortion guitar amps, Bright and Electric pianos, Electronic drums),

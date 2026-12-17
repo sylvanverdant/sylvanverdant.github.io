@@ -5,7 +5,7 @@ layout: default
 
 # Triad – Privacy Policy
 
-**Last updated: 16 December 2026**
+**Last updated: 17 December 2026**
 
 Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). This policy explains what happens to your data when you use it.
 
@@ -35,9 +35,9 @@ Triad offers optional **Triad Studio** upgrades: an auto-renewing yearly subscri
 
 If you email us, we receive your email address and what you write. We use them only to answer you and keep them no longer than needed for that.
 
-## Optional AI Producer (Patch Mode — offline copy/paste)
+## Optional Prompt & Patch (offline copy/paste)
 
-Triad includes an optional **AI Producer** in **Patch Mode**: it generates a text prompt on your device that you can copy and paste into any external AI chat app you already use, and validates the `triad-patch-v1` JSON reply you paste back into Triad. Triad makes **no network requests** in AI Producer and never communicates with any AI service directly. Whatever you paste into an external AI app is governed by that app's own privacy policy.
+Triad includes an optional **Prompt & Patch** workflow: it generates a text prompt on your device that you can copy and paste into any external AI chat app you already use, and validates the `triad-patch-v1` JSON reply you paste back into Triad. Triad has no built-in AI, makes **no network requests** in Prompt & Patch, and never communicates with any AI service directly. Whatever you paste into an external AI app is governed by that app's own privacy policy.
 
 ## Sharing and exporting
 
