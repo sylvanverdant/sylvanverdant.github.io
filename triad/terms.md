@@ -5,7 +5,7 @@ layout: default
 
 # Triad – Terms of Use
 
-**Last updated: 17 December 2026**
+**Last updated: 19 December 2026**
 
 Triad ("the app") is a songwriting studio and music theory app for Android and iOS. It is developed and published by an individual developer under the name Sylvan Verdant Studio ("we", "us"). These terms apply when you download or use it. If you do not agree with them, please do not use the app. Nothing in these terms takes away the rights consumer law gives you where you live.
 
@@ -28,7 +28,7 @@ The free version lets you explore scales, chords and progressions (including Emo
 **Triad Studio** unlocks:
 - Studio sounds and neural amps (Steel and Electro-Acoustic guitars, Jazz, Crunch and Distortion guitar amps, Warm and Crunch bass amps, Bright and Electric pianos, Electronic drums),
 - saving custom patches in the Analog Synth and Drum Synth editors,
-- the full 13-pedal stereo FX Loop (Studio rigs, custom pedalboards and saving chains to your library), timeline FX switches and drum kit mix,
+- the full stereo FX Loop (Studio rigs, custom pedalboards and saving chains to your library), timeline FX switches and drum kit mix,
 - lossless WAV and FLAC audio export, whole-song MIDI, MusicXML and stem export, and complete score and tablature PDFs (without the "Made with Triad" footer).
 
 Triad Studio is available as either:
